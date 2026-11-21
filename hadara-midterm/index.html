@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اختبار الحضارة الإسلامية — المنتصف</title>
+  <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-title">اختبار الحضارة الإسلامية — المنتصف</div>
+      <div class="topbar-actions">
+        <span class="counter" id="counter" dir="ltr" aria-live="polite" aria-label="الإجابات المكتملة">0 / 100</span>
+        <button type="button" class="btn" id="submitBtn">تسليم الاختبار</button>
+        <button type="button" class="btn" id="resetBtn">إعادة الاختبار</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="result-panel hidden" id="resultPanel" aria-live="polite"></section>
+
+    <div class="exam-head">
+      <h1>اختبار الحضارة الإسلامية — المنتصف</h1>
+      <div class="exam-meta">
+        <span>المادة: الحضارة الإسلامية</span>
+        <span>عدد الأسئلة: 100</span>
+        <span>الدرجة: 100</span>
+      </div>
+      <p class="exam-note">اختر إجابة واحدة لكل سؤال.</p>
+    </div>
+
+    <p class="data-error hidden" id="dataError"></p>
+
+    <div id="quiz"></div>
+  </main>
+
+  <script src="./questions.js"></script>
+  <script src="../shared/app.js"></script>
+</body>
+</html>
