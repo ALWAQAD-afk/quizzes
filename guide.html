@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دليل الاستخدام والمشاركة</title>
+  <link rel="stylesheet" href="./catalog.css">
+</head>
+<body>
+  <main class="catalog-page">
+    <header class="catalog-head">
+      <h1>دليل الاستخدام والمشاركة</h1>
+      <p class="catalog-note">تعليمات مختصرة للطلاب والمعلمين والمساهمين.</p>
+    </header>
+
+    <section class="guide-section">
+      <h2>1. استخدام الاختبار</h2>
+      <ol>
+        <li>افتح رابط فهرس الاختبارات.</li>
+        <li>اختر الاختبار المطلوب من القائمة.</li>
+        <li>اختر إجابة واحدة لكل سؤال.</li>
+        <li>تُحفظ الإجابات تلقائيًا في متصفحك عند النقر.</li>
+        <li>اضغط «تسليم الاختبار». إذا بقيت أسئلة دون إجابة ستظهر رسالة تأكيد.</li>
+        <li>راجع النتيجة النهائية، وحالة كل سؤال، والإجابة الصحيحة، والتعليل.</li>
+        <li>استخدم «عرض الأخطاء فقط» لإظهار الأسئلة الخاطئة أو غير المجابة، ثم «عرض الكل» للعودة.</li>
+        <li>اضغط «إعادة الاختبار» لمسح الإجابات والبدء من جديد بعد تأكيد العملية.</li>
+      </ol>
+      <p>لا تحتاج إلى إنشاء حساب لاستخدام الاختبارات.</p>
+    </section>
+
+    <section class="guide-section">
+      <h2>2. مشاركة الروابط</h2>
+      <h3>مشاركة الفهرس كاملًا</h3>
+      <p>أرسل رابط الفهرس ليظهر للمستلم جميع الاختبارات المتاحة:</p>
+      <pre class="guide-code">https://alwaqad-afk.github.io/quizzes/</pre>
+
+      <h3>مشاركة اختبار محدد</h3>
+      <p>أرسل رابط المجلد الخاص بالاختبار مباشرة:</p>
+      <pre class="guide-code">https://alwaqad-afk.github.io/quizzes/hadara-midterm/</pre>
+
+      <h3>مشاركة المستودع</h3>
+      <p>أرسل رابط المستودع لمن يريد الاطلاع على الملفات أو المساهمة:</p>
+      <pre class="guide-code">https://github.com/ALWAQAD-afk/quizzes</pre>
+
+      <h3>طرق الإرسال</h3>
+      <ul>
+        <li>انسخ الرابط وأرسله عبر واتساب أو تيليجرام أو البريد الإلكتروني.</li>
+        <li>يمكن تحويل الرابط إلى رمز QR باستخدام أي أداة خارجية.</li>
+        <li>لا حاجة إلى إرسال الملفات نفسها؛ يكفي إرسال الرابط.</li>
+      </ul>
+
+      <h3>المشاركة مع مساهمين</h3>
+      <ul>
+        <li>لإضافة متعاون: من إعدادات المستودع اختر Collaborators ثم أضف حسابه.</li>
+        <li>أو اطلب منه عمل Fork ثم إرسال Pull Request بالتعديلات.</li>
+        <li>المستودع عام، لذلك يمكن لأي شخص الاطلاع على الملفات دون صلاحية تعديل.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section">
+      <h2>3. إضافة اختبار جديد</h2>
+      <ol>
+        <li>أنشئ مجلدًا جديدًا في جذر المستودع باسم مميز، مثل <code>subject-exam/</code>.</li>
+        <li>ضع داخل المجلد ملفين فقط: <code>index.html</code> و<code>questions.js</code>.</li>
+        <li>اربط ملفات التنسيق والتشغيل المشتركة بمسارات نسبية:</li>
+      </ol>
+      <pre class="guide-code">&lt;link rel="stylesheet" href="../shared/styles.css"&gt;
+&lt;script src="./questions.js"&gt;&lt;/script&gt;
+&lt;script src="../shared/app.js"&gt;&lt;/script&gt;</pre>
+
+      <p>استخدم مفتاح تخزين فريدًا لكل اختبار داخل <code>questions.js</code>:</p>
+      <pre class="guide-code">window.QUIZ_META = {
+  storageKey: "quiz_subject_exam_v1"
+};</pre>
+
+      <p>ثم أضف عنصرًا جديدًا في <code>index.html</code> الرئيسي داخل قائمة الاختبارات، بنفس بنية العنصر الحالي.</p>
+    </section>
+
+    <section class="guide-section">
+      <h2>4. النشر والتحديث</h2>
+      <ol>
+        <li>عدّل الملفات في النسخة المحلية.</li>
+        <li>ارفع التعديلات إلى الفرع <code>main</code>.</li>
+        <li>انتظر انتهاء إعادة بناء GitHub Pages، ثم حدّث الصفحة.</li>
+      </ol>
+      <pre class="guide-code">git add .
+git commit -m "Add new quiz"
+git push</pre>
+      <p>يتحدث الموقع تلقائيًا بعد الدفع إلى المستودع.</p>
+    </section>
+
+    <section class="guide-section">
+      <h2>5. الخصوصية والحفظ</h2>
+      <ul>
+        <li>تُحفظ الإجابات وحالة التسليم في <code>localStorage</code> داخل متصفح المستخدم.</li>
+        <li>لا تُرسل الإجابات إلى خادم، ولا تُجمع بيانات الطلاب.</li>
+        <li>لا يرى المعلم نتائج الطلاب تلقائيًا؛ النتيجة تظهر في متصفح الطالب فقط.</li>
+        <li>مسح بيانات المتصفح أو استخدام متصفح آخر يعني عدم توفر الإجابات السابقة.</li>
+        <li>مفتاح التخزين الحالي: <code>quiz_hadara_midterm_v1</code>.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section">
+      <h2>6. استكشاف الأخطاء</h2>
+      <ul>
+        <li>ظهور 404: تأكد من تفعيل GitHub Pages ومن صحة اسم المجلد في الرابط.</li>
+        <li>عدم ظهور التعديلات: انتظر انتهاء البناء ثم حدّث الصفحة.</li>
+        <li>عدم حفظ الإجابات: تأكد من السماح بالتخزين المحلي في إعدادات المتصفح.</li>
+        <li>عند فتح الفهرس محليًا: افتح <code>index.html</code> داخل مجلد الاختبار إذا لم يفتح رابط المجلد مباشرة.</li>
+      </ul>
+    </section>
+
+    <footer class="catalog-foot">
+      <p><a href="./index.html">العودة إلى فهرس الاختبارات</a></p>
+    </footer>
+  </main>
+</body>
+</html>

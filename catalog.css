@@ -101,6 +101,59 @@ a {
   margin: 0;
 }
 
+.guide-section {
+  margin-bottom: 24px;
+}
+
+.guide-section h2 {
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.guide-section h3 {
+  margin: 14px 0 6px;
+  font-size: 17px;
+}
+
+.guide-section p {
+  margin: 6px 0;
+}
+
+.guide-section ul,
+.guide-section ol {
+  margin: 0 0 10px;
+  padding-right: 22px;
+}
+
+.guide-section li {
+  margin: 2px 0;
+}
+
+.guide-code {
+  margin: 8px 0;
+  padding: 8px 10px;
+  background: #f2f2f2;
+  border: 1px solid var(--border-light);
+  direction: ltr;
+  text-align: left;
+  overflow-x: auto;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre;
+}
+
+code {
+  font-family: "Courier New", monospace;
+  background: #f2f2f2;
+  border: 1px solid #e0e0e0;
+  padding: 0 4px;
+  font-size: 14px;
+}
+
 :focus-visible {
   outline: 2px solid #333333;
   outline-offset: 2px;
