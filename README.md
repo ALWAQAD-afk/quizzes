@@ -6,6 +6,7 @@
 
 - فهرس الاختبارات: `https://alwaqad-afk.github.io/quizzes/`
 - اختبار الحضارة الإسلامية — المنتصف: `https://alwaqad-afk.github.io/quizzes/hadara-midterm/`
+- اختبار فقه المعاوضات: `https://alwaqad-afk.github.io/quizzes/fiqh-muawadat/`
 - دليل الاستخدام والمشاركة: `https://alwaqad-afk.github.io/quizzes/guide.html`
 - المستودع: `https://github.com/ALWAQAD-afk/quizzes`
 
@@ -20,7 +21,10 @@ quizzes/
 ├── shared/
 │   ├── styles.css
 │   └── app.js
-└── hadara-midterm/
+├── hadara-midterm/
+│   ├── index.html
+│   └── questions.js
+└── fiqh-muawadat/
     ├── index.html
     └── questions.js
 ```
