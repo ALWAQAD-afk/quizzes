@@ -1,0 +1,66 @@
+name: بلاغ خطأ في سؤال
+description: الإبلاغ عن خطأ في نص سؤال أو خيار أو إجابة أو تعليل داخل أحد الاختبارات.
+title: "[خطأ سؤال] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        شكرًا لمساعدتك في تحسين بنك الأسئلة. يرجى تحديد السؤال بدقة وإرفاق الدليل إن أمكن.
+        لا تشارك بيانات شخصية أو معلومات حساسة.
+
+  - type: input
+    id: quiz
+    attributes:
+      label: الاختبار
+      description: اسم الاختبار أو رابط الصفحة.
+      placeholder: "مثال: اختبار فقه المعاوضات"
+    validations:
+      required: true
+
+  - type: input
+    id: question-number
+    attributes:
+      label: رقم السؤال
+      description: الرقم الظاهر بجانب السؤال في الصفحة.
+      placeholder: "مثال: 42"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: النص أو الإجابة الحالية
+      description: انسخ نص السؤال والخيارات، وحدد الإجابة المعتمدة حاليًا إن كان الخطأ في الإجابة.
+      placeholder: |
+        نص السؤال:
+        الخيارات:
+        الإجابة المعتمدة:
+        التعليل:
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: التصحيح المقترح
+      description: ما الذي يجب أن يصبح عليه النص أو الخيار أو الإجابة أو التعليل؟
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: الدليل أو المصدر
+      description: آية، حديث، مرجع فقهي، صفحة من المقرر، أو رابط موثوق.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: تأكيدات
+      options:
+        - label: راجعت السؤال في النسخة الحالية من الاختبار.
+          required: true
+        - label: البحث ليس مجرد اختلاف في الصياغة، بل خطأ في المعنى أو الإجابة.
+          required: true
