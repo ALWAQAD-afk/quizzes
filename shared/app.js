@@ -32,7 +32,7 @@
   }
 
   function validateQuestions(list) {
-    if (!Array.isArray(list) || list.length !== 100) {
+    if (!Array.isArray(list) || list.length < 1) {
       return false;
     }
 
@@ -295,7 +295,7 @@
     dataError.classList.remove('hidden');
     submitBtn.disabled = true;
     resetBtn.disabled = true;
-    counterEl.textContent = '0 / 100';
+    counterEl.textContent = '0 / ' + TOTAL;
     quizEl.innerHTML = '';
   }
 

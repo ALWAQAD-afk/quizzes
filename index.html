@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="فهرس الاختبارات القصيرة وبنوك الأسئلة لمختلف المواد.">
   <title>فهرس الاختبارات</title>
   <link rel="stylesheet" href="./catalog.css">
 </head>
@@ -13,28 +14,51 @@
       <p class="catalog-note">اختبارات قصيرة وبنوك أسئلة لمختلف المواد.</p>
     </header>
 
+    <div class="catalog-tools">
+      <label class="search-box" for="quizSearch">
+        <span>بحث</span>
+        <input type="search" id="quizSearch" placeholder="ابحث باسم المادة أو الاختبار..." autocomplete="off">
+      </label>
+      <span class="catalog-count" id="catalogCount" aria-live="polite"></span>
+    </div>
+
     <section class="catalog-list" aria-label="الاختبارات المتاحة">
-      <article class="quiz-item">
+      <article class="quiz-item" data-slug="hadara-midterm" data-storage-key="quiz_hadara_midterm_v1" data-total="100">
         <h2>اختبار الحضارة الإسلامية — المنتصف</h2>
         <p class="quiz-meta">المادة: الحضارة الإسلامية</p>
         <p class="quiz-meta">عدد الأسئلة: 100</p>
+        <p class="quiz-badge-slot" data-resume></p>
         <p class="quiz-link"><a href="./hadara-midterm/">فتح الاختبار</a></p>
       </article>
 
-      <article class="quiz-item">
+      <article class="quiz-item" data-slug="fiqh-muawadat" data-storage-key="quiz_fiqh_muawadat_v1" data-total="100">
         <h2>اختبار فقه المعاوضات</h2>
         <p class="quiz-meta">المادة: فقه المعاوضات والشركات</p>
         <p class="quiz-meta">عدد الأسئلة: 100</p>
+        <p class="quiz-badge-slot" data-resume></p>
         <p class="quiz-link"><a href="./fiqh-muawadat/">فتح الاختبار</a></p>
+      </article>
+
+      <article class="quiz-item" data-slug="fiqh-muawadat-v2" data-storage-key="quiz_fiqh_muawadat_v2" data-total="100">
+        <h2>اختبار فقه المعاوضات <span class="quiz-badge trial">تجريبي</span></h2>
+        <p class="quiz-meta">المادة: فقه المعاوضات والشركات</p>
+        <p class="quiz-meta">عدد الأسئلة: 100</p>
+        <p class="quiz-meta">خريطة أسئلة، وضع تدريب، نتائج مفصلة، ووضع ليلي.</p>
+        <p class="quiz-badge-slot" data-resume></p>
+        <p class="quiz-link"><a href="./fiqh-muawadat-v2/">فتح النسخة التجريبية</a></p>
       </article>
 
       <!-- لإضافة اختبار جديد: أنشئ مجلدًا في جذر المستودع، ثم أضف عنصرًا هنا بنفس البنية. -->
     </section>
 
+    <p class="empty-state hidden" id="emptyState">لا توجد اختبارات تطابق بحثك.</p>
+
     <footer class="catalog-foot">
-      <p>عدد الاختبارات المتاحة: 2</p>
+      <p id="catalogFootCount">عدد الاختبارات المتاحة: 3</p>
       <p><a href="./guide.html">دليل الاستخدام والمشاركة</a></p>
     </footer>
   </main>
+
+  <script src="./catalog.js"></script>
 </body>
 </html>

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: دليل المساهمة
+    url: https://github.com/ALWAQAD-afk/quizzes/blob/main/CONTRIBUTING.md
+    about: تعرّف على طريقة إضافة اختبار أو تصحيح سؤال قبل فتح Issue.
+  - name: دليل الاستخدام والمشاركة
+    url: https://alwaqad-afk.github.io/quizzes/guide.html
+    about: تعليمات استخدام الاختبارات ومشاركة الروابط.
