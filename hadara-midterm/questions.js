@@ -2,7 +2,11 @@
 window.QUIZ_META = {
   "title": "اختبار الحضارة الإسلامية — المنتصف",
   "storageKey": "quiz_hadara_midterm_v1",
-  "total": 100
+  "dataVersion": 1,
+  "total": 100,
+  "subject": "الحضارة الإسلامية",
+  "repo": "ALWAQAD-afk/quizzes",
+  "examPath": "hadara-midterm"
 };
 
 window.QUIZ_QUESTIONS = [

@@ -217,13 +217,6 @@ code {
   line-height: 1.7;
 }
 
-.quiz-badge.trial {
-  background: #eef3ff;
-  border-color: #7a9bf0;
-  color: #1f4fd8;
-  vertical-align: middle;
-}
-
 .quiz-badge.progress {
   background: #fff4d6;
   border-color: #d1a500;
@@ -304,12 +297,6 @@ code {
 
   .search-box:focus-within {
     outline-color: #8fb0ff;
-  }
-
-  .quiz-badge.trial {
-    background: #1d2a44;
-    border-color: #7aa2ff;
-    color: #b3c8ff;
   }
 
   .quiz-badge.progress {

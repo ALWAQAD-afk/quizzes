@@ -2,7 +2,11 @@
 window.QUIZ_META = {
   "title": "اختبار فقه المعاوضات",
   "storageKey": "quiz_fiqh_muawadat_v1",
-  "total": 100
+  "dataVersion": 1,
+  "total": 100,
+  "subject": "فقه المعاوضات والشركات",
+  "repo": "ALWAQAD-afk/quizzes",
+  "examPath": "fiqh-muawadat"
 };
 
 window.QUIZ_QUESTIONS = [
